@@ -1,0 +1,55 @@
+{
+  "name": "ci-cost",
+  "version": "1.0.0",
+  "description": "Analyze GitHub Actions workflows and get specific recommendations to cut CI time and cost",
+  "type": "module",
+  "bin": {
+    "ci-cost": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "lint": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "files": [
+    "dist/",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "github-actions",
+    "ci",
+    "cost",
+    "optimization",
+    "workflow",
+    "devops",
+    "dx"
+  ],
+  "author": "Mario Tavarez",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mariotavarez/ci-cost.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mariotavarez/ci-cost/issues"
+  },
+  "homepage": "https://github.com/mariotavarez/ci-cost#readme",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.0"
+  },
+  "devDependencies": {
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
